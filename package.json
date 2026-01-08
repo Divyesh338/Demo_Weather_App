@@ -7,5 +7,5 @@
   },
   "author": "Divyesh",
   "license": "ISC",
-  "description": ""
+  "description": "A responsive weather application built using HTML, CSS, JavaScript, and GSAP, fetching real-time weather data from the OpenWeather API with smooth animations and an interactive UI"
 }
